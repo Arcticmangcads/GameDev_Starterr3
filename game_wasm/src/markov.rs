@@ -23,7 +23,7 @@ pub fn stationary(transition: Transition) -> Distribution {
     
     let mut power = transition;
     for _ in 0..MAX_SQUARINGS {
-        let mut next = [[0.0; 2];]; // Next = power^2
+        let mut next: [[f64; 2]; _] = [[0.0; 2];2]; // Next = power^2
         for destination in 0..2 {
             for source in 0..2 {
                 for middle in 0..2 {
